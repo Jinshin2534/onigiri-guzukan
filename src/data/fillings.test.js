@@ -1,0 +1,35 @@
+import { describe, it, expect } from 'vitest';
+import { FILLINGS } from './fillings.js';
+import { validateFillings } from '../lib/validate.js';
+import { SHAPE_IDS, renderOnigiri } from '../art/onigiri.js';
+
+describe('FILLINGS', () => {
+  it('バリデーションを通る', () => {
+    expect(validateFillings(FILLINGS, SHAPE_IDS)).toEqual([]);
+  });
+
+  it('20件以上ある', () => {
+    expect(FILLINGS.length).toBeGreaterThanOrEqual(20);
+  });
+
+  it('全件のイラストが描画できる', () => {
+    for (const f of FILLINGS) {
+      expect(() => renderOnigiri(f.art)).not.toThrow();
+    }
+  });
+
+  it('全てのカテゴリに最低1件ある', () => {
+    const used = new Set(FILLINGS.map((f) => f.category));
+    expect(used.size).toBeGreaterThanOrEqual(6);
+  });
+
+  it('全てのシーンに最低1件ある', () => {
+    const used = new Set(FILLINGS.flatMap((f) => f.tags.scene));
+    expect([...used].sort()).toEqual(['bento', 'breakfast', 'drink', 'midnight', 'outing']);
+  });
+
+  it('全ての手軽さに最低1件ある', () => {
+    const used = new Set(FILLINGS.map((f) => f.tags.effort));
+    expect([...used].sort()).toEqual(['cook', 'easy', 'instant']);
+  });
+});
