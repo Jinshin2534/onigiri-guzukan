@@ -1,0 +1,18 @@
+:root {
+  --bg: #fdfaf3;
+  --fg: #2f2a24;
+  --muted: #8b8175;
+  --line: #e7ddcd;
+  --accent: #d9534f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+}
