@@ -16,3 +16,148 @@ body {
   color: var(--fg);
   font-family: system-ui, -apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
 }
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.app__title {
+  font-size: 22px;
+  margin: 8px 0 16px;
+  letter-spacing: 0.08em;
+}
+
+.search {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  margin-bottom: 12px;
+}
+
+.axis {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.axis__label {
+  font-size: 12px;
+  color: var(--muted);
+  width: 4.5em;
+  flex: none;
+}
+
+.chip {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--fg);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.chip--on {
+  background: var(--fg);
+  color: var(--bg);
+  border-color: var(--fg);
+}
+
+.clear,
+.shuffle {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 8px 8px 0 0;
+}
+
+.shuffle {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.count {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 16px 0 8px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 8px 10px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--cat);
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  color: inherit;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  transition: transform 0.12s ease;
+}
+
+.card__art svg {
+  width: 84px;
+  height: 84px;
+  display: block;
+}
+
+.card__name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.card__cat {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.empty {
+  padding: 32px 8px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.empty__relax {
+  display: block;
+  margin: 8px auto;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .axis__label {
+    width: 100%;
+  }
+}
