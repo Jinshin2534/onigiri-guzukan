@@ -256,7 +256,7 @@ export const FILLINGS = [
       '中心に入れて握る',
     ],
     pairing: ['白ごま', '唐辛子'],
-    art: { shape: 'leaf', colors: ['#5a7a3a', '#3f5c28'], seed: 11 },
+    art: { shape: 'leaf', colors: ['#4a6b32', '#658a45'], seed: 11 },
   },
   {
     id: 'nozawana',
@@ -273,7 +273,7 @@ export const FILLINGS = [
       '中心に入れて握る',
     ],
     pairing: ['白ごま', 'かつお節'],
-    art: { shape: 'leaf', colors: ['#4a6b34', '#6f8f4c'], seed: 24 },
+    art: { shape: 'strip', colors: ['#6f9b4a', '#8ab863'], seed: 24 },
   },
   {
     id: 'shiba-zuke',
@@ -1157,7 +1157,7 @@ export const FILLINGS = [
       '中心に入れて握る',
     ],
     pairing: ['白ごま', 'かつお節'],
-    art: { shape: 'leaf', colors: ['#3f6f3a', '#6b9c5c'], seed: 27 },
+    art: { shape: 'leaf', colors: ['#3d6b3a', '#55854f'], seed: 27 },
   },
   {
     id: 'zasai',
@@ -1366,7 +1366,7 @@ export const FILLINGS = [
       '中心に小さじ1ほど入れて握る',
     ],
     pairing: ['白ごま'],
-    art: { shape: 'ooze', colors: ['#9bb06e', '#c9d49c'], seed: 56 },
+    art: { shape: 'grain', colors: ['#dfe6cf', '#8fbf6a'], seed: 56 },
   },
   {
     id: 'iburigakko',
@@ -1469,7 +1469,7 @@ export const FILLINGS = [
       '中心に入れて握る',
     ],
     pairing: ['白ごま'],
-    art: { shape: 'round', colors: ['#d4c98a', '#a89050'], seed: 65 },
+    art: { shape: 'round', colors: ['#ece4cf', '#cbbf9a'], seed: 65 },
   },
   {
     id: 'shio-kombu',
@@ -1521,7 +1521,7 @@ export const FILLINGS = [
       '中心にのせるように握る',
     ],
     pairing: ['白ごま', '大葉'],
-    art: { shape: 'ooze', colors: ['#2f4a34', '#4a6b4a'], seed: 17 },
+    art: { shape: 'ooze', colors: ['#2f4a37', '#4d6b4a'], seed: 17 },
   },
   {
     id: 'mozuku',
@@ -1538,7 +1538,7 @@ export const FILLINGS = [
       '中心に入れて握る',
     ],
     pairing: ['生姜の千切り'],
-    art: { shape: 'ooze', colors: ['#4a5c34', '#6b7a4a'], seed: 67 },
+    art: { shape: 'strip', colors: ['#5c5a35', '#7d7a4a'], seed: 67 },
   },
   {
     id: 'aosa',
@@ -1556,7 +1556,7 @@ export const FILLINGS = [
       '好みの大きさに握る',
     ],
     pairing: ['白ごま', 'じゃこ'],
-    art: { shape: 'mixed', colors: ['#4a7a3a', '#7ba05b'], seed: 68 },
+    art: { shape: 'mixed', colors: ['#6f9b4a', '#8fb865'], seed: 68 },
   },
   {
     id: 'iwa-nori',
@@ -1573,7 +1573,7 @@ export const FILLINGS = [
       '包み込むように握る',
     ],
     pairing: ['白ごま'],
-    art: { shape: 'sheet', colors: ['#1a2620', '#2d3b32'], seed: 70 },
+    art: { shape: 'mixed', colors: ['#1a2b1f', '#33452e'], seed: 70 },
   },
   {
     id: 'wakame-gohan',
@@ -1591,7 +1591,7 @@ export const FILLINGS = [
       '握る',
     ],
     pairing: ['白ごま', 'かつお節'],
-    art: { shape: 'leaf', colors: ['#3f6f5a', '#5c8f6a'], seed: 71 },
+    art: { shape: 'leaf', colors: ['#2b5c46', '#3f7a5c'], seed: 71 },
   },
   {
     id: 'nori-tsukudani',
@@ -1626,7 +1626,7 @@ export const FILLINGS = [
       '粗熱を取って中心に入れて握る',
     ],
     pairing: ['白ごま', 'にんじん'],
-    art: { shape: 'grain', colors: ['#c9a45c', '#8a6b3a'], seed: 74 },
+    art: { shape: 'round', colors: ['#c8a76a', '#e0c48e'], seed: 74 },
   },
   {
     id: 'yaki-miso',
@@ -1661,7 +1661,7 @@ export const FILLINGS = [
       '粗熱を取って中心に入れて握る',
     ],
     pairing: ['刻みねぎ', '白ごま'],
-    art: { shape: 'grain', colors: ['#d9cba0', '#a8843a'], seed: 77 },
+    art: { shape: 'grain', colors: ['#c9b98a', '#8a6b3a'], seed: 77 },
   },
   {
     id: 'atsuage-amakarani',
@@ -1697,7 +1697,7 @@ export const FILLINGS = [
       '粗熱を取って中心に入れて握る',
     ],
     pairing: ['白ごま'],
-    art: { shape: 'grain', colors: ['#d4c48a', '#a8944a'], seed: 80 },
+    art: { shape: 'mixed', colors: ['#d4c48a', '#a8944a'], seed: 80 },
   },
   {
     id: 'hikiwari-natto',
@@ -1714,7 +1714,7 @@ export const FILLINGS = [
       '中心に入れて握る',
     ],
     pairing: ['刻みねぎ', '刻み海苔'],
-    art: { shape: 'ooze', colors: ['#b58f1a', '#8a6b10'], seed: 82 },
+    art: { shape: 'grain', colors: ['#b58f1a', '#8a6b10'], seed: 82 },
   },
   {
     id: 'edamame-miso',
@@ -1820,7 +1820,7 @@ export const FILLINGS = [
       '軽く焼き目をつけると崩れにくい',
     ],
     pairing: ['福神漬け', 'らっきょう'],
-    art: { shape: 'ooze', colors: ['#b8860b', '#8a5a10'], seed: 15 },
+    art: { shape: 'ooze', colors: ['#8a5320', '#b07a35'], seed: 15 },
   },
   {
     id: 'yukari-furikake',
@@ -1837,7 +1837,7 @@ export const FILLINGS = [
       '好みの大きさに握る',
     ],
     pairing: ['白ごま'],
-    art: { shape: 'mixed', colors: ['#a8284f', '#7a1f3a'], seed: 20 },
+    art: { shape: 'mixed', colors: ['#7d5a86', '#9b7aa3'], seed: 20 },
   },
   {
     id: 'gomashio',
@@ -1890,7 +1890,7 @@ export const FILLINGS = [
       'ごま塩をふりながら握る',
     ],
     pairing: ['ごま塩'],
-    art: { shape: 'mixed', colors: ['#8a2a35', '#e0a8ad'], seed: 44 },
+    art: { shape: 'grain', colors: ['#8c3b3b', '#b56b5c'], seed: 44 },
   },
   {
     id: 'zakkoku-gohan',
@@ -1924,6 +1924,6 @@ export const FILLINGS = [
       '好みの大きさに握る',
     ],
     pairing: ['白ごま'],
-    art: { shape: 'grain', colors: ['#d94f6b', '#5c7a3a'], seed: 56 },
+    art: { shape: 'mixed', colors: ['#d94f6b', '#5c9b4a', '#d4a83a'], seed: 56 },
   },
 ];
