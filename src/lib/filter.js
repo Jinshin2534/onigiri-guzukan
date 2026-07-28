@@ -24,11 +24,9 @@ export function applyFilter(fillings, criteria) {
 
 /** 0件のときに「どの条件を外せば何件になるか」を件数の多い順で返す */
 export function relaxSuggestions(fillings, criteria) {
-  const setAxes = AXES.filter((axis) => (criteria[axis.key] ?? []).length > 0);
-  if (setAxes.length <= 1) return [];
-
   const suggestions = [];
-  for (const axis of setAxes) {
+  for (const axis of AXES) {
+    if ((criteria[axis.key] ?? []).length === 0) continue;
     const relaxed = { ...criteria, [axis.key]: [] };
     const count = applyFilter(fillings, relaxed).length;
     if (count > 0) suggestions.push({ axis: axis.key, label: axis.label, count });

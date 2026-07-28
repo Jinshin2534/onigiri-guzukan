@@ -68,7 +68,7 @@ describe('relaxSuggestions', () => {
   });
 
   it('外しても0件のままの軸は含めない', () => {
-    const criteria = { ...EMPTY_CRITERIA, scene: ['drink'] };
+    const criteria = { ...EMPTY_CRITERIA, scene: ['drink'], q: 'そんな具はない' };
     const suggestions = relaxSuggestions(DATA, criteria);
     expect(suggestions).toEqual([]);
   });
