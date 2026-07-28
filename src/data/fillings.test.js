@@ -8,8 +8,8 @@ describe('FILLINGS', () => {
     expect(validateFillings(FILLINGS, SHAPE_IDS)).toEqual([]);
   });
 
-  it('20件以上ある', () => {
-    expect(FILLINGS.length).toBeGreaterThanOrEqual(20);
+  it('100件以上ある', () => {
+    expect(FILLINGS.length).toBeGreaterThanOrEqual(100);
   });
 
   it('全件のイラストが描画できる', () => {
