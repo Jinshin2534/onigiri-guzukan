@@ -17,8 +17,18 @@ function navigate(next) {
   if (window.location.hash === hash) {
     state = next;
     render();
-  } else {
+    return;
+  }
+  // ビュー（grid⇄detail）が変わる遷移は履歴に積む。
+  // グリッド表示のまま criteria だけが変わる遷移（検索・チップ操作）は
+  // 履歴を汚さないよう replaceState にする。hashchange は発火しないので
+  // ここで明示的に render() する。
+  if (next.view !== state.view) {
     window.location.hash = hash;
+  } else {
+    history.replaceState(null, '', hash);
+    state = next;
+    render();
   }
 }
 
@@ -64,7 +74,27 @@ function shuffle() {
     render();
     return;
   }
-  navigate({ view: 'detail', id: picked.id, criteria: state.criteria });
+  playShuffleAnimation(() => {
+    navigate({ view: 'detail', id: picked.id, criteria: state.criteria });
+  });
+}
+
+/** カードが数枚めくれて止まる程度の短い演出。0.6秒以内に必ず done() を呼ぶ */
+function playShuffleAnimation(done) {
+  const reduceMotion =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cards = mainEl.querySelectorAll('.card');
+  if (reduceMotion || cards.length === 0) {
+    done();
+    return;
+  }
+  const targets = Array.from(cards).slice(0, 5);
+  targets.forEach((card, i) => {
+    card.style.animationDelay = `${i * 30}ms`;
+    card.classList.add('card--flip');
+  });
+  setTimeout(done, 500);
 }
 
 window.addEventListener('hashchange', onHashChange);

@@ -28,12 +28,13 @@ describe('renderOnigiri', () => {
     }
   });
 
-  it('タグの開閉数が釣り合っている（壊れたSVGを出さない）', () => {
+  it('<svg>と</svg>がそれぞれちょうど1個で、undefined/NaNを含まない（壊れたSVGを出さない）', () => {
     for (const shape of SHAPE_IDS) {
       const svg = renderOnigiri({ shape, colors: ['#aa3333'], seed: 5 });
-      const opens = (svg.match(/</g) || []).length;
-      const closes = (svg.match(/>/g) || []).length;
-      expect(opens).toBe(closes);
+      expect((svg.match(/<svg/g) || []).length).toBe(1);
+      expect((svg.match(/<\/svg>/g) || []).length).toBe(1);
+      expect(svg).not.toContain('undefined');
+      expect(svg).not.toContain('NaN');
     }
   });
 

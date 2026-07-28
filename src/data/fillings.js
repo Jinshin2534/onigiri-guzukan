@@ -869,7 +869,7 @@ export const FILLINGS = [
       '半分に折りたたむように中心に入れて握る',
     ],
     pairing: ['白ごま', 'からし'],
-    art: { shape: 'sheet', colors: ['#7a4630', '#c48a5c'], seed: 94 },
+    art: { shape: 'swirl', colors: ['#7a4630', '#c48a5c'], seed: 94 },
   },
   {
     id: 'tori-gomoku',

@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { FILLINGS } from './fillings.js';
 import { validateFillings } from '../lib/validate.js';
 import { SHAPE_IDS, renderOnigiri } from '../art/onigiri.js';
+import { CATEGORIES } from './vocab.js';
 
 describe('FILLINGS', () => {
   it('バリデーションを通る', () => {
@@ -18,9 +19,10 @@ describe('FILLINGS', () => {
     }
   });
 
-  it('全てのカテゴリに最低1件ある', () => {
+  it('全8カテゴリすべてに最低1件ある', () => {
     const used = new Set(FILLINGS.map((f) => f.category));
-    expect(used.size).toBeGreaterThanOrEqual(6);
+    const allCategoryIds = CATEGORIES.map((c) => c.id).sort();
+    expect([...used].sort()).toEqual(allCategoryIds);
   });
 
   it('全てのシーンに最低1件ある', () => {

@@ -16,7 +16,7 @@ export function renderOnigiri({ shape, colors, seed }) {
   const rng = createRng(seed);
   const filling = renderShape(shape, colors, rng);
 
-  return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img">
+  return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <path d="M50 12 L88 78 Q90 86 82 86 L18 86 Q10 86 12 78 Z" fill="${RICE}" stroke="${RICE_SHADE}" stroke-width="2" stroke-linejoin="round" />
   <path d="M22 86 Q10 86 12 78 L20 64 L20 86 Z" fill="${RICE_SHADE}" opacity="0.5" />
   <rect x="20" y="66" width="60" height="20" fill="${NORI}" />
