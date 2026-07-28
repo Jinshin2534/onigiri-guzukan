@@ -4,10 +4,12 @@
 
 ## 開発
 
+```bash
 pnpm install
 pnpm dev     # http://localhost:5340
 pnpm test    # Vitest
 pnpm build
+```
 
 ## 構成
 
